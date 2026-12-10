@@ -51,7 +51,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "NaEhbZ7m23M",
+     "title": "Judge Reveals Secrets Behind Winning Ride",
+     "channel": "Official AQHA",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "OkGD59hk1CY",
+     "title": "Judges Perspective Rookie Ranch Riding",
+     "channel": "Official AQHA",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0003",
@@ -74,7 +89,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "eGNHxmzC_0g",
+     "title": "Versatility Ranch Horse - Mozaun McKibben",
+     "channel": "Virtual Horse Help",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0004",
@@ -102,7 +125,22 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "QKfkVpIZsnA",
+     "title": "Saddle Horns: Which One Do You Want on Your Horse Saddle?",
+     "channel": "Bits N Spurs",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "4oFwMw0DtAg",
+     "title": "Saddle Horns",
+     "channel": "Pat & Deb Puckett",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0005",
@@ -125,7 +163,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "njPVHzD7pR4",
+     "title": "How to use a back cinch on your western saddle",
+     "channel": "Honestly Horses",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "aF_DRpbDdWI",
+     "title": "Breast Collar and Back Cinch Correct Fit",
+     "channel": "equisearch",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0006",
@@ -153,7 +206,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "f2W7ijfrtIE",
+     "title": "How to Cinch Up with a Double Rigging",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0007",
@@ -260,7 +321,22 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "yI-1_ag0ItY",
+     "title": "The Secrets of Saddle Trees.",
+     "channel": "Nick Pernokas",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "fyrR6i1GYSQ",
+     "title": "Warren Wright's Saddletrees",
+     "channel": "Western Horseman",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0011",
@@ -321,7 +397,22 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "KdxFTidLTPU",
+     "title": "Western Saddle Bar Angles Explained - What is the difference between a Semi QH Bar and a Full QH Bar",
+     "channel": "Trailsaddles",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "hMicwHoDIpo",
+     "title": "Gullet size, Bar angle and Bar spread",
+     "channel": "Becky Amio",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0013",
@@ -354,7 +445,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "4oFwMw0DtAg",
+     "title": "Saddle Horns",
+     "channel": "Pat & Deb Puckett",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0014",
@@ -382,7 +481,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "KtAO81gvRPU",
+     "title": "How to Dally  Without Looking at Your Saddle Horn | Learn to Rope",
+     "channel": "3:10 EDU | Ranch Roping Tutorials",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0015",
@@ -410,7 +517,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "g8u8ZzlJlRc",
+     "title": "Your Offside Billet and Back Cinch Hobble Strap",
+     "channel": "Pat & Deb Puckett",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0016",
@@ -438,7 +553,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "aF_DRpbDdWI",
+     "title": "Breast Collar and Back Cinch Correct Fit",
+     "channel": "equisearch",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0017",
@@ -461,7 +584,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Jyx2VLYDNDQ",
+     "title": "How to Find Rigging position on a Saddle",
+     "channel": "Code Of The West",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "vXsFVzQowZ8",
+     "title": "Rigging Positions",
+     "channel": "Bitterroot Saddle Co - Bob Trezona",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0018",
@@ -494,7 +632,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "RHKjT10aXjw",
+     "title": "Gary Dunshee - Horses - Rigging Demonstration",
+     "channel": "RanchTV at Texas A&M AgriLife Extension",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0019",
@@ -522,7 +668,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "GB_nWDFRGwY",
+     "title": "Gary Dunshee - Horses - Flat Plate Rigging",
+     "channel": "RanchTV at Texas A&M AgriLife Extension",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0020",
@@ -606,7 +760,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "PsuUCSGf0Vs",
+     "title": "California Vaquero Gear - Tapaderos",
+     "channel": "Pat & Deb Puckett",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0023",
@@ -657,7 +819,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "YUXY3UG0pc8",
+     "title": "Pat's Slick Fork Saddle",
+     "channel": "Pat & Deb Puckett",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "I9tN2tj_dmc",
+     "title": "Not All Slick Fork Saddles Are Wades",
+     "channel": "Cowboy Campus University by Keith Stewart",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0025",
@@ -685,7 +862,22 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "mWoORDN8_R8",
+     "title": "Western Saddle Fit - the Essentials",
+     "channel": "Western Saddle Fit",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "FK_64YYfBFY",
+     "title": "How to Find the Correct Saddle Fit for Your Horse",
+     "channel": "Circle Y Saddles",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0026",
@@ -713,7 +905,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "8Ahe_3_RJsw",
+     "title": "Western Saddle Wither Clearance by Schleese Saddlery",
+     "channel": "SCHLEESE SADDLERY",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0027",
@@ -741,7 +941,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ht4izu65gD4",
+     "title": "How to tell if your saddle fits | Kate Ballard, Society of Master Saddlers",
+     "channel": "SmartPak",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0028",
@@ -774,7 +982,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "f-Fpf2Nqzlo",
+     "title": "Updated Tutorial: How to Check Your Saddle Fit at Home (Easy, Accurate, & Horse-Approved!)",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0029",
@@ -797,7 +1013,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "fq7mQqPYjL4",
+     "title": "Where to Position Your Western Saddle",
+     "channel": "Western Saddle Fit",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0030",
@@ -815,7 +1039,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ssAnZqf6C6g",
+     "title": "Sweat Patterns, Dry Spots and Saddle Fit - Saddle Fit Tip Courtesy of SaddleFit 4 Life®",
+     "channel": "SCHLEESE SADDLERY",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0031",
@@ -843,7 +1075,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "q8UN_XTU0jA",
+     "title": "Tip #9: Saddle Tree Width - The 9 Points of Western Saddle Fit",
+     "channel": "SCHLEESE SADDLERY",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0032",
@@ -866,7 +1106,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "qtuIAGPodFo",
+     "title": "How to find your Seat Size in a Western Saddle",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0033",
@@ -930,7 +1178,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "cZCcslwk238",
+     "title": "Horse Training for the Ranch Classes - Ranch Reining, Ranch Pleasure, Ranch Trail",
+     "channel": "Larry Trocha Horse Training",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0036",
@@ -976,7 +1232,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "cqLiRpZSi0Y",
+     "title": "UNL Horse Judging - Judging Ranch riding",
+     "channel": "Kathy Anderson",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0038",
@@ -1096,7 +1360,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Gg1_0CWFdh0",
+     "title": "Basics of Ranch Trail",
+     "channel": "Cook Feed & Outdoor",
+     "fit": "good",
+     "status": "approved"
+    },
+    {
+     "id": "zj-DXj2Iuew",
+     "title": "Introduction to Ranch Trail | How Ranch Trail Scoring Really Works",
+     "channel": "Horse Stories",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0043",
@@ -1224,7 +1503,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "rMW8-FZwRX0",
+     "title": "Ranch Cutting Example Video",
+     "channel": "West Coast Ranch Horse",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0049",
@@ -1270,7 +1557,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "I2vVpE2zGjU",
+     "title": "Educate yourself on The Historical VAQUERO: Myths and Fact",
+     "channel": "Broomtail Country",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "XW7edjoLnAI",
+     "title": "How Historical Vaquero Equipment Shaped the Art of Western Horsemanship",
+     "channel": "Hoof & Honest",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0051",
@@ -1288,7 +1590,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "lHMog8BgZwM",
+     "title": "The Vaquero Saddle",
+     "channel": "DustyChapsaddles",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0052",
@@ -1316,7 +1626,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "h_kU4U2_l7E",
+     "title": "Three Styles of Cowboy EQUIPMENT",
+     "channel": "Broomtail Country",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0053",
@@ -1339,7 +1657,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "h_kU4U2_l7E",
+     "title": "Three Styles of Cowboy EQUIPMENT",
+     "channel": "Broomtail Country",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0054",
@@ -1750,7 +2076,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "M6GchB01tPE",
+     "title": "Western Saddle Types Explained | A Beginner's Guide to Every Western Riding Discipline",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0071",
@@ -1773,7 +2107,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "mM957S7d08s",
+     "title": "When is a Wade Saddle Not Really a Wade Saddle?",
+     "channel": "Dry Creek Wrangler School",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0072",
@@ -1796,7 +2138,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "M6GchB01tPE",
+     "title": "Western Saddle Types Explained | A Beginner's Guide to Every Western Riding Discipline",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0073",
@@ -1906,7 +2256,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JI9ifdcNex4",
+     "title": "Buying A Used Saddle - Part 1",
+     "channel": "Dry Creek Wrangler School",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0078",
@@ -1929,7 +2287,22 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "QXk_LVd4h6s",
+     "title": "Tack Tip: How to Check for a Broken Saddle Tree",
+     "channel": "Big Bend Saddlery",
+     "fit": "good",
+     "status": "approved"
+    },
+    {
+     "id": "W0fyQYX5LWs",
+     "title": "How to tell if your saddle has a broken tree | Kate Ballard, Society of Master Saddlers",
+     "channel": "SmartPak",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0079",
@@ -1952,7 +2325,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JI9ifdcNex4",
+     "title": "Buying A Used Saddle - Part 1",
+     "channel": "Dry Creek Wrangler School",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0080",
@@ -2143,7 +2524,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "njPVHzD7pR4",
+     "title": "How to use a back cinch on your western saddle",
+     "channel": "Honestly Horses",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0087",
@@ -2166,7 +2555,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "f-Fpf2Nqzlo",
+     "title": "Updated Tutorial: How to Check Your Saddle Fit at Home (Easy, Accurate, & Horse-Approved!)",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0088",
@@ -2212,7 +2609,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "g_oDJhwVKFI",
+     "title": "How To 🧼Clean✨ A Western Saddle! (Complete Guide)",
+     "channel": "Horse Perfect",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0090",
@@ -2240,7 +2645,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "g_oDJhwVKFI",
+     "title": "How To 🧼Clean✨ A Western Saddle! (Complete Guide)",
+     "channel": "Horse Perfect",
+     "fit": "good",
+     "status": "approved"
+    },
+    {
+     "id": "NThXfcNGYpo",
+     "title": "Cleaning and conditioning a Western Saddle to bring it back to life",
+     "channel": "LoneStarWoman Equestrian",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0091",
@@ -2268,7 +2688,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "xoHmsV8JEts",
+     "title": "How to Oil a Western Saddle",
+     "channel": "Online Equestrian Lessons",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0092",
@@ -2324,7 +2752,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JBawcnqLb3Y",
+     "title": "Tack Tip: Some Tips for Storing Your Saddle Between Rides",
+     "channel": "Big Bend Saddlery",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "RANCH-QA-0094",
@@ -2352,7 +2788,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "E8h7OZHkeW8",
+     "title": "Tack Tip: How to Treat a Water Soaked Saddle",
+     "channel": "Big Bend Saddlery",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   }
  ]
 }
